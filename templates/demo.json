@@ -1,0 +1,19 @@
+{
+  "title": "Django模板示例",
+  "heading": "欢迎使用Django模板开发工具",
+  "content": "这是一个简单的Django模板示例，展示了基本的变量渲染和循环功能。",
+  "items": [
+    {
+      "name": "功能1",
+      "value": "实时预览Django模板"
+    },
+    {
+      "name": "功能2", 
+      "value": "热更新支持"
+    },
+    {
+      "name": "功能3",
+      "value": "简单易用的界面"
+    }
+  ]
+}
